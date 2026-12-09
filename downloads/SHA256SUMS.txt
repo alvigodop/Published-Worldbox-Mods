@@ -1,3 +1,7 @@
 602f0ac7aae0240986c6d7d197248d5d15efe1f127446993cd17c02ae44487a5  FirstContactDiplomacy-0.1.5.zip
 88429df40461d4b9b5ef5e267daecee2e280a77e36c974f851ead07363768973  StartupConsoleHide-0.1.1.zip
 2977ca4f9c3097455bce03beb4ef51ed4515c9bf2ca5e7b9b15c36ced34c4fa9  BloodlineGenetics-0.2.0.zip
+f8903c4749729e6721922710a5f32661c5fb2be3fffc65a680154fed41a30958  WorldBox120FPSProfile-1.0.0.zip
+9ff6c85cbb166a67166c75ba10fc1faf86925d5de3d33c8f125f21190d6682a0  DivineDynastiesPerformanceCore-0.2.0.zip
+38e5625644b1868b1ff57a9539f4dea33480fdfb6f473bd75741d68eab2abfb2  TradeBox-0.1.0-dev10.7-dd2.zip
+6a834dedf499e2fa3266a6ae8aefd875f304a41929b338607963da0be4137f84  DiplomacyOverhaul-v0.14.0-army-counter-patch.zip

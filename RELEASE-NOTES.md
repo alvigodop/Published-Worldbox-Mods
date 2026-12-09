@@ -22,4 +22,28 @@ An enhanced fork of Genetics Plus by sq_yan. Designate founders, track named blo
 
 [Download BloodlineGenetics-0.2.0.zip](downloads/BloodlineGenetics-0.2.0.zip)
 
-All three packages target Windows WorldBox 0.51.2 build 719 with NeoModLoader 1.2.1.1. Verify your download against the [SHA-256 checksums](downloads/SHA256SUMS.txt).
+## WorldBox 120 FPS Profile v1.0.0
+
+Set a 120 FPS cap for individual launches, with no Companion dependency. Ordinary launches without the opt-in variable retain stock pacing. Some worlds run below the cap, and simulation timing can change. See install instructions for the per-launch PowerShell example.
+
+[Installation and verification](WorldBoxFrameRateProfile/README.md) | [Download ZIP](downloads/WorldBox120FPSProfile-1.0.0.zip)
+
+## Divine Dynasties Performance Core v0.2.0
+
+Optimizes four terrain calculations with the exact qualified Living World 1.1.0. Install the [author's archived dependency](https://gamebanana.com/dl/1853957) separately. The dependency and private experiments are not bundled. Missing or different dependencies leave the original path in place. No FPS gain is guaranteed.
+
+[Installation and verification](DivineDynastiesPerformanceCore/README.md) | [Download ZIP](downloads/DivineDynastiesPerformanceCore-0.2.0.zip)
+
+## TradeBox 0.1.0-dev10.7-dd2 — Build-719 Compatibility
+
+A compatibility fork of [TradeBox by Lous12](https://github.com/Lous12/TradeBox/releases/tag/v0.1.0-dev10.7). Resets existing state at map changes and replaces broad city discovery with the native city collection. In the earlier matched test, both methods returned the same 149 eligible cities in the same order. This is not a whole-game FPS claim. Replace the original TradeBox installation; do not run both.
+
+[Installation and verification](TradeBox/README.md) | [Download ZIP](downloads/TradeBox-0.1.0-dev10.7-dd2.zip)
+
+## Diplomacy Overhaul Army Counter Patch v1.0.0
+
+This is a **patch**, not a standalone mod or the full fork. Obtain [Lapis0x0's Diplomacy Overhaul v0.14.0](https://github.com/Lapis0x0/worldbox-diplomacy-overhaul/releases/tag/v0.14.0) separately and use Git to apply this patch. The native toggle hides and restores the count text for selected and ordered armies without changing flags or military AI. Earlier scoped native verification preserved selection, orders and order colors.
+
+[Installation and verification](DiplomacyOverhaulArmyCounter/README.md) | [Download ZIP](downloads/DiplomacyOverhaul-v0.14.0-army-counter-patch.zip)
+
+The packages target Windows WorldBox 0.51.2 build 719 with NeoModLoader 1.2.1.1. Verify your download against the [SHA-256 checksums](downloads/SHA256SUMS.txt).

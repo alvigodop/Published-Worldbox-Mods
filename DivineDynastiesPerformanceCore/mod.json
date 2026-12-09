@@ -1,0 +1,15 @@
+{
+  "name": "Divine Dynasties Performance Core",
+  "author": "Divine Dynasties",
+  "version": "0.2.0",
+  "description": "Build-719 Living World terrain optimization with a launch-time opt-out.",
+  "GUID": "driftai.worldbox.performance-core",
+  "targetGameBuild": 719,
+  "ModType": 0,
+  "UsePublicizedAssembly": false,
+  "Dependencies": [],
+  "OptionalDependencies": [
+    "beranitakut.livingworld"
+  ],
+  "IncompatibleWith": []
+}

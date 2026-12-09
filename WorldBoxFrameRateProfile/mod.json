@@ -1,0 +1,13 @@
+{
+  "name": "WorldBox 120 FPS Profile",
+  "author": "Divine Dynasties",
+  "version": "1.0.0",
+  "description": "Opt-in Unity frame cap for individual launches.",
+  "GUID": "driftai.worldbox.frame-rate",
+  "targetGameBuild": 719,
+  "ModType": 0,
+  "UsePublicizedAssembly": false,
+  "Dependencies": [],
+  "OptionalDependencies": [],
+  "IncompatibleWith": []
+}

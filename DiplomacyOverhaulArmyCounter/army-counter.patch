@@ -1,0 +1,55 @@
+diff --git a/Code/Military/Visuals.cs b/Code/Military/Visuals.cs
+--- a/Code/Military/Visuals.cs
++++ b/Code/Military/Visuals.cs
+@@ -34,7 +34,7 @@
+                 render_map = true,
+                 add_camera_zoom_multiplier = false
+             });
+-            // 原版地图上军队旗子的精灵自带文字，只在调试选项里才显示人数；改为选中的军队显示，打开了那个选项则全部显示
++            // 原版地图上军队旗子的精灵自带文字，只在调试选项里才显示人数；保留命令着色
+             QuantumSpriteAsset armies = AssetManager.quantum_sprites.get("armies");
+             if (armies != null) armies.draw_call = DrawArmyFlags;
+         }
+@@ -66,16 +66,7 @@
+             renderer.sortingOrder = pSprite.sprite_renderer.sortingOrder;
+         }
+ 
+-        // 正在下令的军队：框选、单击旗帜、拉近框选的士兵所属的军队，或者指挥军队神力选好的那支
+-        static List<Army> CommandedArmies()
+-        {
+-            if (!World.world.isAnyPowerSelected()) return BoxCommand.SelectedArmies();
+-            var list = new List<Army>();
+-            if (Selected(Powers.CommandArmy) && Powers.AliveArmy(Powers._army)) list.Add(Powers._army);
+-            return list;
+-        }
+-
+-        // 照抄原版 QuantumSpriteLibrary.drawArmies，只改人数：选中的军队、玩家下过令的军队显示；打开了原版「军队旁显示人数」选项则全部显示
++        // 原版「军队旁显示人数」选项控制所有人数文本，玩家命令继续决定颜色
+         static void DrawArmyFlags(QuantumSpriteAsset pAsset)
+         {
+             if (!Military.On)
+@@ -85,8 +76,7 @@
+             }
+             if (!PlayerConfig.optionBoolEnabled("marks_armies")) return;
+             if (global::Zones.showArmyZones() && global::Zones.showMapNames()) return;
+-            List<Army> selected = CommandedArmies();
+-            bool show_all = DebugConfig.isOn(DebugOption.ShowAmountNearArmy);
++            bool show_counts = DebugConfig.isOn(DebugOption.ShowAmountNearArmy);
+             int num = 0;
+             for (int i = 0; i < World.world.armies.list.Count; i++)
+             {
+@@ -97,10 +87,12 @@
+                 if (captain.isInMagnet() || !captain.current_zone.visible || !captain.isKingdomCiv()) continue;
+                 Kingdom kingdom = captain.kingdom;
+                 var sprite = (QuantumSpriteWithText)QuantumSpriteLibrary.drawQuantumSprite(pAsset, captain.current_position, null, kingdom, captain.city);
+-                bool commanded = Orders.IsCommanded(army);
+-                if (show_all || commanded || selected.Contains(army))
++                if (show_counts)
++                {
++                    bool commanded = Orders.IsCommanded(army);
+                     ShowCount(sprite, army.countUnits().ToString(),
+                         !commanded ? Color.white : Orders.IsForced(army) ? CountAttack : CountStation);
++                }
+                 else sprite.text.gameObject.SetActive(false);
+                 if (!pAsset.group_system.is_within_active_index) num++;
+                 sprite.setSprite(DynamicSprites.getIcon(Guard.Is(army) ? GuardFlag : LocalFlag, kingdom.getColor()));
