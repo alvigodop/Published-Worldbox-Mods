@@ -1,17 +1,21 @@
 # Startup Console Hide 0.1.1
 
-Closes WorldBox's native startup console once the game is ready. Logging continues, and you can reopen the console normally. The hider stops after it confirms the console is closed or its startup time limit expires.
+Keeps WorldBox's native startup console out of the way without disabling logging. If it starts open, the mod attempts to close it once the game is ready. Once visibility is confirmed or the startup deadline expires, the hider stops and the native console still works.
 
-**Requires:** Windows WorldBox 0.51.2 (build 719) and [NeoModLoader](https://github.com/WorldBoxOpenMods/ModLoader). The development baseline uses NeoModLoader 1.2.1.1. No other mod is required. Other versions and platforms are unverified.
+**Supported:** Windows WorldBox 0.51.2 (build 719), with [NeoModLoader 1.2.1.1](https://github.com/WorldBoxOpenMods/ModLoader). The mod checks the game's original Assembly-CSharp.dll module version ID (MVID): 3aa7d3da-1573-446f-8db1-3cd80acc5c24. A different native assembly is rejected even if the version label matches. Do not replace or modify game DLLs to bypass the check. Other game builds, platforms and loader versions are unverified.
+
+**Dependencies:** No other mod is required.
 
 ## Install
 
-1. With WorldBox closed, install NeoModLoader and enable Experimental Mode if required by your game setup.
-2. Extract the release ZIP into the game's Mods folder. Check that Mods/StartupConsoleHide/mod.json exists just one level down. Remove any older copy of Startup Console Hide, including one in a folder named StartupConsole.
-3. Start WorldBox normally. The mod doesn't add a console hotkey; use the native console control to reopen it. To uninstall, close the game and remove the mod folder.
+1. Close WorldBox and install NeoModLoader. If your loader setup requires it, enable Experimental Mode.
+2. Extract StartupConsoleHide-0.1.1.zip into the game's Mods folder. Verify Mods/StartupConsoleHide/mod.json exists. Remove older copies, including any in a folder named StartupConsole.
+3. Start normally. Press the native backtick key to reopen the console. To uninstall, close the game and remove the mod folder.
 
-## Known limits
+## Verification and limitations
 
-The mod hides the native console panel, not NeoModLoader panels or other mods' windows. It does not permanently suppress console visibility. Missing panels, competing console mods and unusually long startups are not verified. Controlled starts previously confirmed hiding, normal reopening and continued logging. This standalone package is awaiting its clean-install runtime check.
+- Earlier isolated startup trials observed active hiding, reopening through the native console, and continued logging.
+- The standalone source compiled against the original game assembly and loaded with NeoModLoader and First Contact Diplomacy. The console was already hidden at startup. The native backtick reopened it and showed fresh logs. Active hiding was not exercised in that run.
+- This mod only handles the native startup console, not NeoModLoader panels or other mods' windows. Competing console mods and unusually long startups have not been verified.
 
-**Credits:** Divine Dynasties, distributed by AlvigodOP. WorldBox and NeoModLoader are separate projects; none of their files are bundled.
+**Credits:** Divine Dynasties contributors; distributed by AlvigodOP. Original source is [MIT licensed](LICENSE). WorldBox and NeoModLoader files are not included.

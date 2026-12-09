@@ -1,10 +1,10 @@
 # Published WorldBox Mods
 
-Standalone Divine Dynasties mods for Windows WorldBox 0.51.2, build 719, with NeoModLoader.
+Installable WorldBox gameplay and quality-of-life mods from the Divine Dynasties contributors. These source ZIPs are for **Windows WorldBox 0.51.2, build 719, with NeoModLoader 1.2.1.1**. Each mod is optional and installs separately.
 
-| Mod | Version | What it does |
+| Mod | What it does | Install ZIP |
 | --- | --- | --- |
-| [First Contact Diplomacy](FirstContactDiplomacy/README.md) | 0.1.5 | Kingdoms discover one another through physical encounters, before ordinary foreign diplomacy. |
-| [Startup Console Hide](StartupConsoleHide/README.md) | 0.1.1 | Hides the startup console without turning off logging or preventing normal reopening. |
+| [First Contact Diplomacy 0.1.5](FirstContactDiplomacy/README.md) | Kingdoms discover one another through physical encounters before ordinary war and alliance actions. | [Download ZIP](downloads/FirstContactDiplomacy-0.1.5.zip) |
+| [Startup Console Hide 0.1.1](StartupConsoleHide/README.md) | Keeps the native startup console hidden without disabling logging or manual reopening. | [Download ZIP](downloads/StartupConsoleHide-0.1.1.zip) |
 
-Install each mod separately using its instructions. [Download files](downloads/) and [SHA-256 checksums](downloads/SHA256SUMS.txt) are available here. These are private review candidates, not public releases. The proposed MIT license is pending approval.
+Open a mod's page for installation, native assembly restrictions, and verification limits. See [SHA-256 checksums](downloads/SHA256SUMS.txt) and [release notes](RELEASE-NOTES.md). The two mods' original source is MIT licensed; game and loader files are not included.

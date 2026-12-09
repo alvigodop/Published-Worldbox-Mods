@@ -1,17 +1,21 @@
 # First Contact Diplomacy 0.1.5
 
-Kingdoms discover one another when living, uncarried citizens meet on the same dry tile or within two connected orthogonal steps. Sailing past a kingdom or crossing its border isn't enough. Knowledge is mutual and persists in the save. Ordinary foreign war and alliance choices are restricted until contact; internal rebellions and independence from an existing overlord are not foreign contact.
+Kingdoms must meet before ordinary foreign diplomacy. Contact occurs when living, uncarried citizens of two kingdoms meet on the same dry tile or within two connected orthogonal steps. Crossing a border or sailing past a kingdom isn't enough. Discovery is mutual and persists in the save.
 
-**Requires:** Windows WorldBox 0.51.2 (build 719) and [NeoModLoader](https://github.com/WorldBoxOpenMods/ModLoader). The development baseline uses NeoModLoader 1.2.1.1. No other mod is required. [Diplomacy Overhaul](https://github.com/Lapis0x0/worldbox-diplomacy-overhaul) is optional; its recognized independence route is exempt. Other game builds, loaders and mod combinations are not verified.
+**Supported:** Windows WorldBox 0.51.2 (build 719), with [NeoModLoader 1.2.1.1](https://github.com/WorldBoxOpenMods/ModLoader). The mod checks the game's original Assembly-CSharp.dll module version ID (MVID): 3aa7d3da-1573-446f-8db1-3cd80acc5c24. A different native assembly is rejected even if the version label matches. Do not replace or modify game DLLs to bypass the check. Other game builds, platforms and loader versions are unverified.
+
+**Dependencies:** No other mod is required. [Diplomacy Overhaul](https://github.com/Lapis0x0/worldbox-diplomacy-overhaul) is optional; its recognized independence action is not treated as foreign contact. Compatibility with other mod combinations has not been established.
 
 ## Install
 
-1. With WorldBox closed, install NeoModLoader and enable Experimental Mode if required by your game setup.
-2. Extract the release ZIP into the game's Mods folder. Check that Mods/FirstContactDiplomacy/mod.json exists just one level down. Remove any older copy of First Contact Diplomacy; do not load two copies.
-3. Start WorldBox normally and confirm the mod appears loaded. Use a new world or a copy of your save when trying it for the first time. To uninstall, close the game and remove that mod folder.
+1. Close WorldBox and install NeoModLoader. If your loader setup requires it, enable Experimental Mode.
+2. Extract FirstContactDiplomacy-0.1.5.zip into the game's Mods folder. Verify Mods/FirstContactDiplomacy/mod.json exists, not a nested copy. Remove older copies of the same mod.
+3. Start normally. For a first try, use a new world or a copy of a save. To uninstall, close the game and remove the mod folder.
 
-## Known limits
+## Verification and limitations
 
-This mod doesn't create voyages, change AI sailing, or rewrite existing diplomacy. Direct low-level calls by other mods and automatic coalition participation are outside verified coverage. Old discovery flags based on borders aren't imported. A previously queued war against an unknown kingdom can be blocked without restoring its plot progress. Controlled encounters and save/reload were previously witnessed; organic overseas discovery is not verified. This standalone package is awaiting its clean-install runtime check.
+- Earlier controlled gameplay checks verified blocked ordinary war and alliance actions before contact, discovery after an encounter, persistence through save/reload, and a permitted alliance afterward.
+- The standalone source compiled against the original game assembly and loaded with NeoModLoader and Startup Console Hide, without any other gameplay mods. The standalone run did not independently reproduce the transition from contact to unlocked diplomacy.
+- Organic overseas discovery has not been verified. This mod does not create voyages, change AI sailing, or rewrite existing diplomacy. Direct low-level calls from other mods and automatic coalition participation are outside verification. A blocked legacy war plot may lose progress under the base game's normal handling.
 
-**Credits:** Divine Dynasties, distributed by AlvigodOP. WorldBox, NeoModLoader and the optional Diplomacy Overhaul are separate projects; none of their files are bundled.
+**Credits:** Divine Dynasties contributors; distributed by AlvigodOP. Original source is [MIT licensed](LICENSE). WorldBox, NeoModLoader and Diplomacy Overhaul files are not included.
