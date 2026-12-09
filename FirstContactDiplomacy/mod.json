@@ -1,0 +1,12 @@
+{
+  "name": "First Contact Diplomacy",
+  "author": "Divine Dynasties",
+  "version": "0.1.5",
+  "description": "Kingdoms learn about foreign civilizations from physical encounters between living units.",
+  "GUID": "driftai.worldbox.first-contact",
+  "targetGameBuild": 719,
+  "UsePublicizedAssembly": false,
+  "Dependencies": [],
+  "OptionalDependencies": ["lapis0x0_diplomacy_overhaul"],
+  "IncompatibleWith": []
+}

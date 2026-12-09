@@ -1,0 +1,2 @@
+5963edec125f5c74bf05623d1684805baec1855d2cac3392c8b23948d98fef1c  FirstContactDiplomacy-0.1.5.zip
+b72a1828e1650b1615a52639e140bf70fdd86eb52ed9effb21ed0020f2e67a56  StartupConsoleHide-0.1.1.zip
