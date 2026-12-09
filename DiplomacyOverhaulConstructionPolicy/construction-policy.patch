@@ -1,0 +1,136 @@
+--- a/Code/Government/Policies.cs
++++ b/Code/Government/Policies.cs
+@@ -77,7 +77,10 @@
+         public const string Territory = "vd_pol_territory";
+         public const string Form = "vd_pol_form";
+         public const string Office = "vd_pol_office";
+-        public const string Customs = "vd_pol_customs";
++        public const string Customs = "vd_pol_customs";
++        public const string Construction = "vd_pol_construction";
++        public const int LocalConstruction = 0, CivilianConstruction = 1, CastleConstruction = 2,
++            RingConstruction = 3, CoastalConstruction = 4, MilitaryConstruction = 5;
+         public const string Army = "vd_pol_army";
+         public const string Navy = "vd_pol_navy";
+         public const string Arms = "vd_pol_arms";
+@@ -204,6 +207,19 @@
+             });
+             Add(new Policy
+             {
++                id = Construction, tab = PolicyTab.Domestic, axis = PolicyAxis.Central,
++                icon = "ui/Icons/iconVillages", count = 6, load = 0.15f,
++                shown = k => Buildings.On,
++                read = k =>
++                {
++                    if (!Settings.ParliamentEnabled) return LocalConstruction;
++                    k.data.get(Construction, out int value, LocalConstruction);
++                    return value >= LocalConstruction && value <= MilitaryConstruction ? value : LocalConstruction;
++                },
++                lean = ConstructionPreference
++            });
++            Add(new Policy
++            {
+                 id = Customs, tab = PolicyTab.Domestic, axis = PolicyAxis.Central, icon = "ui/Icons/iconCulture",
+                 lean = (k, pc) => -CustomsForeign * pc.foreign + (pc.ruling ? CustomsUnify * Parliament.KingdomForeign(k) : 0f)
+             });
+@@ -258,6 +274,44 @@
+             ShowTributeTraits(!Settings.ParliamentEnabled);
+         }
+ 
++        static float ConstructionPreference(Kingdom kingdom, ParliamentClan clan)
++        {
++            float front = Works.FrontShare(kingdom, clan);
++            int preference;
++            if (Is(clan, "militarist") && front >= 0.3f) preference = MilitaryConstruction;
++            else if (clan.coast >= 0.6f && Value(kingdom, Navy) == SeaPower) preference = CoastalConstruction;
++            else if (front >= 0.3f) preference = RingConstruction;
++            else if (clan.Local && clan.far >= 0.5f) preference = LocalConstruction;
++            else if (Is(clan, "administrator")) preference = CivilianConstruction;
++            else preference = clan.ruling ? CastleConstruction : CivilianConstruction;
++            return Get(Construction).Center(preference);
++        }
++
++        public static float ConstructionWeight(City city, string building, int policy)
++        {
++            bool tower = building == Buildings.Tower;
++            bool barracks = building == Buildings.Barracks;
++            bool civilian = building == Buildings.Market || building == Buildings.Windmill || building == Buildings.Temple;
++            switch (policy)
++            {
++                case CivilianConstruction:
++                    return civilian ? 1.25f : tower || barracks ? 0.8f : 1f;
++                case CastleConstruction:
++                    return tower && city.isCapitalCity() ? 1.45f : barracks && city.isCapitalCity() ? 1.15f : 1f;
++                case RingConstruction:
++                    return tower ? 1.35f : civilian ? 0.9f : 1f;
++                case CoastalConstruction:
++                    if (!tower && !barracks) return 1f;
++                    foreach (Building b in city.buildings)
++                        if (b != null && b.component_docks != null && !b.isRekt()) return tower ? 1.40f : 1.15f;
++                    return 1f;
++                case MilitaryConstruction:
++                    return barracks ? 1.4f : tower ? 1.15f : civilian ? 0.9f : 1f;
++                default:
++                    return 1f;
++            }
++        }
++
+         static void Add(Policy pPolicy)
+         {
+             All.Add(pPolicy);
+@@ -404,6 +458,9 @@
+                 case Tax:
+                     rows.Add((republic ? "vd_eff_tribute_republic" : "vd_eff_tribute", Percent(TributeRates[pOption])));
+                     break;
++                case Construction:
++                    rows.Add(("vd_eff_construction", NeoModLoader.General.LM.Get(pPolicy.OptionKey(pOption) + "_effect")));
++                    break;
+                 case Territory:
+                     if (pOption == LimitedFeudal) break;
+                     rows.Add(("vd_eff_grant", Change(GrantFactors[pOption])));
+--- a/Code/Economy/Works.cs
++++ b/Code/Economy/Works.cs
+@@ -80,7 +80,8 @@
+             ctx.threatened = ctx.threat != null && Treasury.Threatened(pKingdom, power);
+             ctx.reserve = Treasury.Reserve(pKingdom, ctx.threatened);
+ 
+-            var candidates = new List<Candidate>();
++            var candidates = new List<Candidate>();
++            int construction = Policies.Value(pKingdom, Policies.Construction);
+             float needTotal = 0f;
+             int seatsTotal = 0, fronts = 0, cities = 0;
+             foreach (City city in pKingdom.getCities())
+@@ -106,7 +107,9 @@
+                         int n = Buildings.Count(city, type);
+                         float marginal = Buildings.Weight(n + 1) - Buildings.Weight(n);
+                         // 价钱不进分数：贵的项目照样挑，钱不够就攒
+-                        candidates.Add(new Candidate { city = city, type = type, need = need, cost = cost, score = need * marginal });
++                        float priority = Policies.ConstructionWeight(city, type, construction);
++                        candidates.Add(new Candidate { city = city, type = type, need = need, cost = cost,
++                            score = need * marginal * priority });
+                     }
+                 }
+                 city.data.set(KeyNeed, cityNeed);
+--- a/Locales/en.json
++++ b/Locales/en.json
+@@ -855,5 +855,19 @@
+   "vd_bloc_list_empty": "Every house still goes its own way",
+   "vd_sort_by_seats": "Sort by Seats",
+   "vd_bloc_tip_cities": "Cities",
+-  "vd_parliament_show_blocs": "Show blocs"
+-}
++  "vd_parliament_show_blocs": "Show blocs",
++  "vd_pol_construction": "Construction policy",
++  "vd_pol_construction_0": "Local",
++  "vd_pol_construction_1": "Civilian",
++  "vd_pol_construction_2": "Castle",
++  "vd_pol_construction_3": "Rings",
++  "vd_pol_construction_4": "Coast",
++  "vd_pol_construction_5": "Military",
++  "vd_eff_construction": "Public works priority",
++  "vd_pol_construction_0_effect": "Each settlement uses its local needs",
++  "vd_pol_construction_1_effect": "Markets, windmills and temples",
++  "vd_pol_construction_2_effect": "Capital towers and barracks",
++  "vd_pol_construction_3_effect": "Defensive towers across settlements",
++  "vd_pol_construction_4_effect": "Towers and barracks in port towns",
++  "vd_pol_construction_5_effect": "Barracks and military infrastructure"
++}

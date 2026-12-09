@@ -5,3 +5,4 @@ f8903c4749729e6721922710a5f32661c5fb2be3fffc65a680154fed41a30958  WorldBox120FPS
 9ff6c85cbb166a67166c75ba10fc1faf86925d5de3d33c8f125f21190d6682a0  DivineDynastiesPerformanceCore-0.2.0.zip
 38e5625644b1868b1ff57a9539f4dea33480fdfb6f473bd75741d68eab2abfb2  TradeBox-0.1.0-dev10.7-dd2.zip
 6a834dedf499e2fa3266a6ae8aefd875f304a41929b338607963da0be4137f84  DiplomacyOverhaul-v0.14.0-army-counter-patch.zip
+a4913ac80cba0b609b9b6c9323ee645644c20b478e6c5976b73f27f9582a2f41  DiplomacyOverhaul-v0.14.0-construction-policy-patch.zip

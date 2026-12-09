@@ -11,5 +11,6 @@ Installable WorldBox gameplay and quality-of-life mods from the Divine Dynasties
 | [Divine Dynasties Performance Core v0.2.0](DivineDynastiesPerformanceCore/README.md) | Guarded terrain optimization for exactly Living World 1.1.0. | [Download ZIP](downloads/DivineDynastiesPerformanceCore-0.2.0.zip) |
 | [TradeBox 0.1.0-dev10.7-dd2 — Build-719 Compatibility](TradeBox/README.md) | Resets per-world trade state and uses the native city list. | [Download ZIP](downloads/TradeBox-0.1.0-dev10.7-dd2.zip) |
 | [Diplomacy Overhaul Army Counter Patch v1.0.0](DiplomacyOverhaulArmyCounter/README.md) | One-file patch for the native army-count toggle; base mod not included. | [Download ZIP](downloads/DiplomacyOverhaul-v0.14.0-army-counter-patch.zip) |
+| [Diplomacy Overhaul Construction Policy Patch v1.0.0](DiplomacyOverhaulConstructionPolicy/README.md) | Six Parliament construction priorities for the exact upstream mod; base mod not included. | [Download ZIP](downloads/DiplomacyOverhaul-v0.14.0-construction-policy-patch.zip) |
 
 Open a mod's page for installation, native assembly restrictions, and verification limits. See [SHA-256 checksums](downloads/SHA256SUMS.txt) and [release notes](RELEASE-NOTES.md). The released code is MIT licensed; game and loader files are not included.

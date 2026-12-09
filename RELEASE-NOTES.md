@@ -46,4 +46,12 @@ This is a **patch**, not a standalone mod or the full fork. Obtain [Lapis0x0's D
 
 [Installation and verification](DiplomacyOverhaulArmyCounter/README.md) | [Download ZIP](downloads/DiplomacyOverhaul-v0.14.0-army-counter-patch.zip)
 
+## Diplomacy Overhaul v0.14.0 - Construction Policy Patch
+
+Adds six Parliament construction priorities: Local Autonomy, Civilian Development, Castle Doctrine, Ring Doctrine, Coastal Defense, and Military Development. The existing public-works system still checks eligibility and pays costs. Fortification Interop is not required.
+
+This is a patch, not a standalone mod. It targets Windows WorldBox 0.51.2 build 719 with NeoModLoader 1.2.1.1. In an earlier controlled native comparison using the same restored world, Civilian Development selected a windmill and Castle Doctrine selected a watchtower. Each run debited 5 gold and its matching material cost once. The published patch was applied offline to the exact upstream inputs and the three outputs matched the qualified hashes. Autonomous votes, succession, and rewind were not qualified. No new native run was performed for packaging.
+
+[Installation and verification](DiplomacyOverhaulConstructionPolicy/README.md) | [Download ZIP](downloads/DiplomacyOverhaul-v0.14.0-construction-policy-patch.zip)
+
 The packages target Windows WorldBox 0.51.2 build 719 with NeoModLoader 1.2.1.1. Verify your download against the [SHA-256 checksums](downloads/SHA256SUMS.txt).
