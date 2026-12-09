@@ -1,0 +1,7 @@
+{
+    "gp.config.group.hotkeys": [
+        { "Type": 2, "Id": "gp.config.open_window",       "TextVal": "F7" },
+        { "Type": 2, "Id": "gp.config.set_selected_100",  "TextVal": "F8" },
+        { "Type": 2, "Id": "gp.config.clear_selected",    "TextVal": "F9" }
+    ]
+}

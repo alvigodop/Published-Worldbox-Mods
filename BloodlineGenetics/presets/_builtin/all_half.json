@@ -1,0 +1,6 @@
+{
+    "name": "Half Chance (50%)",
+    "type": "all_max",
+    "propagate": false,
+    "chance": 0.5
+}

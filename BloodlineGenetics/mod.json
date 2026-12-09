@@ -1,0 +1,13 @@
+{
+  "name": "Genetics Plus",
+  "author": "sq_yan",
+  "version": "0.2.0",
+  "description": "Bloodline Genetics: an enhanced Genetics Plus fork with founder bloodlines, inherited membership and Birth Rules. Founder setup and Birth Rules features use compatible Meta Rules.",
+  "Dependencies": [],
+  "OptionalDependencies": [],
+  "IncompatibleWith": [
+    "XUDROS_ADVANCED_GENETICS"
+  ],
+  "targetGameBuild": 719,
+  "UsePublicizedAssembly": true
+}
