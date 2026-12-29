@@ -1,0 +1,17 @@
+{
+  "name": "Divine Dynasties: Third-Party Compatibility Guards",
+  "author": "Divine Dynasties",
+  "version": "0.1.0",
+  "description": "Independently written MIT runtime Harmony guards for separately installed third-party mods (Topic of Love 1.3.0 birth/housing safety, InsightLoreBox 0.3.5 Alt+7/Alt+8 hotkey remap, and Chronicle 1.3.0 world-epoch/save-digest isolation). Zero third-party code included.",
+  "GUID": "driftai.worldbox.third-party-compat",
+  "targetGameBuild": 719,
+  "ModType": 0,
+  "UsePublicizedAssembly": false,
+  "Dependencies": [],
+  "OptionalDependencies": [
+    "topicoflove",
+    "you.insightlore",
+    "MICROWAVE805_CHRONICLE"
+  ],
+  "IncompatibleWith": []
+}

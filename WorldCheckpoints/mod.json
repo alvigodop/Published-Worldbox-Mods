@@ -1,0 +1,13 @@
+{
+  "name": "Divine Dynasties: World Checkpoints",
+  "author": "Divine Dynasties",
+  "version": "0.1.0",
+  "description": "Opt-in whole-world build-719 replay checkpoints with SHA-256 integrity verification, coherent mod sidecar checks, read-only preview mode, and isolated timeline branching.",
+  "GUID": "driftai.worldbox.world-checkpoints",
+  "targetGameBuild": 719,
+  "ModType": 0,
+  "UsePublicizedAssembly": true,
+  "Dependencies": [],
+  "OptionalDependencies": [],
+  "IncompatibleWith": []
+}

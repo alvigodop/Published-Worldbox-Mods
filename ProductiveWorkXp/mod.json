@@ -1,0 +1,13 @@
+{
+  "name": "Divine Dynasties: Productive Work XP",
+  "author": "Divine Dynasties",
+  "version": "0.1.0",
+  "description": "Awards verified experience for productive citizen resource extraction and optional completed construction without rewarding cancelled jobs or storage withdrawals.",
+  "GUID": "driftai.worldbox.productive-work-xp",
+  "targetGameBuild": 719,
+  "ModType": 0,
+  "UsePublicizedAssembly": true,
+  "Dependencies": [],
+  "OptionalDependencies": [],
+  "IncompatibleWith": []
+}

@@ -1,3 +1,6 @@
+a93c6aa5f16a2c65e1488e2a9eae965764e413158c2b8923d357532b5d47c79b  WorldBoxProductiveWorkXp-0.1.0.zip
+5a21c59e11f804cfa0303b708348522159f284505c7ffe88d701ea5e63792a25  WorldBoxCheckpoints-0.1.0.zip
+8b06ed9a0df5466d0c186b402c3190bcbb57ff79266bb337ac7cdf86ffe1ca6c  WorldBoxThirdPartyCompat-0.1.0.zip
 731fc256aa0a1e151baf28997d52c8ed47eb2b3aca52a6405a79a16b4d3747be  DivineDynastiesPerformanceCore-0.3.0.zip
 db6145527cc09f537d1f12ba1ea934933705ab751d6f8b9db7f73c73523576c8  DiplomacyOverhaul-0.14.0-dd1.zip
 2d54d45fdc3e51ca264f89f8c76c06628fe490246e319cda6854121bd907768d  MetaRules-0.8.0-dd1.zip

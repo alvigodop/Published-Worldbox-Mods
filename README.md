@@ -13,6 +13,9 @@ Installable WorldBox gameplay and quality-of-life mods from the Divine Dynasties
 | [Divine Dynasties: Civilian Employment 0.2.1](CivilianEmployment/README.md) | Standalone MIT aptitude-based hiring, useful idle work, emergency food relief, evacuation, and overseas migration. | [Download ZIP](downloads/WorldBoxCivilianEmployment-0.2.1.zip) |
 | [Divine Dynasties: Civilian Response 0.3.0](CivilianResponse/README.md) | Standalone MIT career education, merit-aware leadership, military drills/morale/campaign supply, and wildlife pack flanking & herd migration. | [Download ZIP](downloads/WorldBoxCivilianResponse-0.3.0.zip) |
 | [Divine Dynasties: Civic Payroll & Banking 0.2.1](CivicPayroll/README.md) | Standalone MIT conserved wages, demand-sensitive food/equipment markets, personal banking, direct-child inheritance, welfare, and corruption safeguards. | [Download ZIP](downloads/WorldBoxCivicPayroll-0.2.1.zip) |
+| [Divine Dynasties: Productive Work XP 0.1.0](ProductiveWorkXp/README.md) | Standalone MIT experience observer awarding XP only on verified citizen resource extraction and optional completed construction. | [Download ZIP](downloads/WorldBoxProductiveWorkXp-0.1.0.zip) |
+| [Divine Dynasties: World Checkpoints 0.1.0](WorldCheckpoints/README.md) | Standalone MIT opt-in whole-world build-719 rewind checkpoints with SHA-256 verification, read-only preview mode, and isolated timeline branching. | [Download ZIP](downloads/WorldBoxCheckpoints-0.1.0.zip) |
+| [Divine Dynasties: Third-Party Compatibility Guards 0.1.0](ThirdPartyCompat/README.md) | Independently written MIT runtime Harmony guards for separately installed Topic of Love 1.3.0, InsightLoreBox 0.3.5, and Chronicle 1.3.0 (zero third-party code included). | [Download ZIP](downloads/WorldBoxThirdPartyCompat-0.1.0.zip) |
 | [Meta Rules 0.8.0-dd1](MetaRules/README.md) | MIT community fork of [Gaok1's Meta Rules 0.8.0](https://github.com/Gaok1/worldbox-meta-rules) adding Stat Efficiency optimization, At Death / Former (session) Historical Members UI, and a non-competing standalone MIT fallback archive. | [Download ZIP](downloads/MetaRules-0.8.0-dd1.zip) |
 | [Divine Dynasties: Custom Traits 0.1.0](WorldBoxCustomTraits/README.md) | JSON-authored custom traits (`custom_traits.json`) with configurable natural birth emergence and 1-/2-parent inheritance. | [Download ZIP](downloads/WorldBoxCustomTraits-0.1.0.zip) |
 | [Fortification Interoperability 0.1.0](FortificationInterop/README.md) | Coordinates Frontiers 2.0.1 and Walls & Sieges 1.4.0 through Diplomacy Overhaul Parliament wall doctrines without redistributing upstream mods. | [Download ZIP](downloads/WorldBoxFortificationInterop-0.1.0.zip) |
@@ -26,12 +29,16 @@ Installable WorldBox gameplay and quality-of-life mods from the Divine Dynasties
 
 Open a mod's page for installation, native assembly notes, and verification limits. See [SHA-256 checksums](downloads/SHA256SUMS.txt) and [release notes](RELEASE-NOTES.md). Released code is MIT licensed; game and loader files are not included.
 
-## Third-party license boundaries
+## Third-party license boundaries & MIT companion paths
 
-The following third-party mods are **not** redistributed here because their upstream repositories do not carry permissive redistribution licenses (attribution alone does not authorize redistributing restricted or unlicensed third-party code):
+The following third-party mods are **not** redistributed here because their upstream repositories do not carry permissive redistribution licenses (attribution alone does not authorize redistributing restricted or unlicensed third-party code). Independently written MIT companions and standalone alternatives cover the specific features listed below; they are not full replacements for every upstream mod.
 
-| Third-party mod | Status |
+| Third-party mod (obtain separately) | MIT Divine Dynasties companion / standalone option |
 | --- | --- |
-| Living Lineage, Civ Mind, Classical Economics Observer, Chronicle, ReplayBox, InsightLoreBox, Topic of Love | Obtain original upstream releases separately from their authors. Our standalone MIT Divine Dynasties mods (`CivilianEmployment`, `CivilianResponse`, `CivicPayroll`, `MetaRules 0.8.0-dd1`) operate independently without requiring modified copies of these mods; future compatibility add-ons will ship only as independently written MIT modules that never redistribute upstream code. |
+| Topic of Love 1.3.0, InsightLoreBox 0.3.5, Chronicle 1.3.0 | Install the original upstream mod(s) from their authors and pair with [Third-Party Compatibility Guards 0.1.0](ThirdPartyCompat/README.md) for build-719 birth/housing safety, Alt+7/Alt+8 hotkey remapping, and Chronicle world-epoch/save-digest isolation. |
+| Living Lineage 1.0.0 | Works natively alongside [Meta Rules 0.8.0-dd1](MetaRules/README.md) (which also includes a non-competing standalone MIT fallback when Living Lineage is absent). |
+| Civ Mind Overhaul | Verified citizen extraction & builder completion XP is available standalone in [Productive Work XP 0.1.0](ProductiveWorkXp/README.md). |
+| ReplayBox | Standalone build-719 opt-in whole-world checkpoints & branching are available in [World Checkpoints 0.1.0](WorldCheckpoints/README.md). |
+| Classical Economics | Standalone conserved wages, markets, banking, inheritance, and welfare are available in [Civic Payroll & Banking 0.2.1](CivicPayroll/README.md). |
 
 For currently available packages, use the [Releases page](https://github.com/alvigodop/Published-Worldbox-Mods/releases) and the download table above.

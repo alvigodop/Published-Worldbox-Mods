@@ -1,0 +1,20 @@
+{
+  "Default": [
+    {
+      "Id": "JobXpAmount",
+      "Type": "INT_SLIDER",
+      "IconPath": "",
+      "IntVal": 5,
+      "MinIntVal": 0,
+      "MaxIntVal": 20,
+      "Callback": "DivineDynasties.ProductiveWorkXp.Main:OnJobXpAmountChanged"
+    },
+    {
+      "Id": "BuilderCompletionXpEnabled",
+      "Type": "SWITCH",
+      "IconPath": "",
+      "BoolVal": false,
+      "Callback": "DivineDynasties.ProductiveWorkXp.Main:OnBuilderCompletionXpChanged"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "Default": [
+    {
+      "Id": "GuardTopicOfLove",
+      "Type": "SWITCH",
+      "IconPath": "",
+      "BoolVal": true,
+      "Callback": "DivineDynasties.ThirdPartyCompat.Main:OnGuardTopicOfLoveChanged"
+    },
+    {
+      "Id": "GuardInsightLoreBoxHotkeys",
+      "Type": "SWITCH",
+      "IconPath": "",
+      "BoolVal": true,
+      "Callback": "DivineDynasties.ThirdPartyCompat.Main:OnGuardInsightLoreBoxChanged"
+    },
+    {
+      "Id": "GuardChronicleSaves",
+      "Type": "SWITCH",
+      "IconPath": "",
+      "BoolVal": true,
+      "Callback": "DivineDynasties.ThirdPartyCompat.Main:OnGuardChronicleChanged"
+    }
+  ]
+}

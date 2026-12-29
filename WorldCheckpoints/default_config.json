@@ -1,0 +1,22 @@
+{
+  "Default": [
+    {
+      "Id": "saveInterval",
+      "Type": "INT_SLIDER",
+      "IconPath": "",
+      "IntVal": 60,
+      "MinIntVal": 30,
+      "MaxIntVal": 300,
+      "Callback": "DivineDynasties.WorldCheckpoints.Main:OnSaveIntervalChanged"
+    },
+    {
+      "Id": "maxSaves",
+      "Type": "INT_SLIDER",
+      "IconPath": "",
+      "IntVal": 8,
+      "MinIntVal": 3,
+      "MaxIntVal": 20,
+      "Callback": "DivineDynasties.WorldCheckpoints.Main:OnMaxSavesChanged"
+    }
+  ]
+}

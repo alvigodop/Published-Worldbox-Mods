@@ -1,5 +1,23 @@
 # WorldBox mod release notes
 
+## Divine Dynasties: Third-Party Compatibility Guards v0.1.0
+
+Independently written MIT runtime Harmony guards for separately installed third-party mods (`UsePublicizedAssembly: false`, zero third-party code included). Automatically detects and guards whichever supported upstream mods you install: **Topic of Love 1.3.0** (non-genealogy birth safety, missing/dead parent fallback, native city housing limits), **InsightLoreBox 0.3.5** (`F7`/`F8` → `Alt+7`/`Alt+8` IL transpiler remap), and **Chronicle 1.3.0** (`MapStats` world-epoch reset, null-save guard, and `chronicle.dat.map-sha256` sidecar digest verification).
+
+[Install and compatibility](ThirdPartyCompat/README.md) · [WorldBoxThirdPartyCompat-0.1.0.zip](downloads/WorldBoxThirdPartyCompat-0.1.0.zip)
+
+## Divine Dynasties: World Checkpoints v0.1.0
+
+Standalone MIT whole-world build-719 rewind checkpoint engine (inspired by ReplayBox; 100% original code and zero third-party assets). Opt-in timed and manual checkpoints (`Shift+R/S/Left/Right/End/Enter`), SHA-256 manifest verification, atomic eviction protecting the live return point, read-only preview save blocking, sidecar checks (`WorldForge`, `OceanBox`, `Living World`, `Chronicle`), and isolated timeline branching.
+
+[Install and compatibility](WorldCheckpoints/README.md) · [WorldBoxCheckpoints-0.1.0.zip](downloads/WorldBoxCheckpoints-0.1.0.zip)
+
+## Divine Dynasties: Productive Work XP v0.1.0
+
+Standalone MIT experience observer awarding verified XP only when a citizen genuinely extracts expected output resources (`BehExtractResourcesFromBuilding`) or optionally completes construction (`BehBuildTarget`), without rewarding cancelled jobs or storage withdrawals and without requiring Civ Mind Overhaul.
+
+[Install and compatibility](ProductiveWorkXp/README.md) · [WorldBoxProductiveWorkXp-0.1.0.zip](downloads/WorldBoxProductiveWorkXp-0.1.0.zip)
+
 ## WorldForge v1.0.0-dd719.9 — Build-719 Compatibility Fork
 
 MIT community fork of Aymaan's WorldForge v1.0.0 rebuilt cleanly from pristine MIT upstream source (original `LICENSE` preserved verbatim; unofficial Divine Dynasties release). Implements the `WorldBoxMods.Shared.NativeAccess` and world-bound `OceanFieldData` contracts required by `OceanBox 1.0.0-dd719.40-c13r1`, retires flooded non-liquid vegetation before paused saves, isolates world history timelines and sidecars per world epoch, and fixes Unity `OnGUI` style allocation in `HistorySiteRenderer`.
