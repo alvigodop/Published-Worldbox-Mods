@@ -1,0 +1,84 @@
+{
+  "vd_group_vassal": [
+    {
+      "Id": "vd_feudal_enabled",
+      "Type": "SWITCH",
+      "IconPath": "ui/Icons/iconVillages",
+      "BoolVal": true
+    }
+  ],
+  "vd_group_peace": [
+    {
+      "Id": "vd_peace_enabled",
+      "Type": "SWITCH",
+      "IconPath": "ui/Icons/iconWar",
+      "BoolVal": true
+    }
+  ],
+  "vd_group_government": [
+    {
+      "Id": "vd_gov_auto_enabled",
+      "Type": "SWITCH",
+      "IconPath": "ui/Icons/iconCrown",
+      "BoolVal": true
+    },
+    {
+      "Id": "vd_gov_name_enabled",
+      "Type": "SWITCH",
+      "IconPath": "ui/Icons/iconKingdom",
+      "BoolVal": true
+    },
+    {
+      "Id": "vd_gov_events_enabled",
+      "Type": "SWITCH",
+      "IconPath": "ui/Icons/iconClan",
+      "BoolVal": true
+    }
+  ],
+  "vd_group_cycle": [
+    {
+      "Id": "vd_cycle_enabled",
+      "Type": "SWITCH",
+      "IconPath": "ui/Icons/iconFireSkull",
+      "BoolVal": true
+    }
+  ],
+  "vd_group_perf": [
+    {
+      "Id": "vd_perf_enabled",
+      "Type": "SWITCH",
+      "IconPath": "ui/Icons/iconClock",
+      "BoolVal": true
+    }
+  ],
+  "vd_group_parliament": [
+    {
+      "Id": "vd_parliament_enabled",
+      "Type": "SWITCH",
+      "IconPath": "ui/Icons/iconKings",
+      "BoolVal": true
+    },
+    {
+      "Id": "vd_policy_log_enabled",
+      "Type": "SWITCH",
+      "IconPath": "ui/Icons/iconKings",
+      "BoolVal": true
+    }
+  ],
+  "vd_group_military": [
+    {
+      "Id": "vd_military_enabled",
+      "Type": "SWITCH",
+      "IconPath": "ui/Icons/iconWar",
+      "BoolVal": true
+    }
+  ],
+  "vd_group_economy": [
+    {
+      "Id": "vd_buildings_enabled",
+      "Type": "SWITCH",
+      "IconPath": "ui/Icons/iconMoney",
+      "BoolVal": true
+    }
+  ]
+}

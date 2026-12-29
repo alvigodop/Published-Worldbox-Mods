@@ -1,5 +1,7 @@
 # Diplomacy Overhaul v0.14.0 - Construction Policy Patch
 
+> **Compatibility:** This patch is for stock upstream 0.14.0 only. It is already included in the [Divine Dynasties community fork 0.14.0-dd1](../DiplomacyOverhaul/README.md); do not apply it on top of that fork.
+
 Adds six Parliament construction priorities: Local Autonomy, Civilian Development, Castle Doctrine, Ring Doctrine, Coastal Defense, and Military Development. The existing public-works system still checks eligibility and pays costs. Fortification Interop is not required.
 
 ## Install

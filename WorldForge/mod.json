@@ -1,0 +1,14 @@
+{
+  "name": "WorldForge",
+  "author": "Aymaan",
+  "version": "1.0.0-dd719.9",
+  "description": "Advanced procedural map generator with tectonic plate simulation, Perlin noise terrain, biome classification, river systems, mountain chains, and civilization placement. Includes 6 presets (Earth-like, Pangaea, Archipelago, Ring World, Fjords, Desert Planet), share codes, and real-time preview.",
+  "iconPath": "icon.png",
+  "GUID": "Aymaan.WorldForge",
+  "targetGameBuild": 719,
+  "ModType": 1,
+  "UsePublicizedAssembly": true,
+  "Dependencies": [],
+  "OptionalDependencies": [],
+  "IncompatibleWith": []
+}

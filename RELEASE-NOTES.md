@@ -1,5 +1,29 @@
 # WorldBox mod release notes
 
+## WorldForge v1.0.0-dd719.9 — Build-719 Compatibility Fork
+
+MIT community fork of Aymaan's WorldForge v1.0.0 rebuilt cleanly from pristine MIT upstream source (original `LICENSE` preserved verbatim; unofficial Divine Dynasties release). Implements the `WorldBoxMods.Shared.NativeAccess` and world-bound `OceanFieldData` contracts required by `OceanBox 1.0.0-dd719.40-c13r1`, retires flooded non-liquid vegetation before paused saves, isolates world history timelines and sidecars per world epoch, and fixes Unity `OnGUI` style allocation in `HistorySiteRenderer`.
+
+[Install and compatibility](WorldForge/README.md) · [WorldForge-1.0.0-dd719.9.zip](downloads/WorldForge-1.0.0-dd719.9.zip)
+
+## Diplomacy Overhaul v0.14.0-dd1 — Divine Dynasties Community Fork
+
+MIT community fork of [Lapis0x0's Diplomacy Overhaul v0.14.0](https://github.com/Lapis0x0/worldbox-diplomacy-overhaul/releases/tag/v0.14.0) (original `LICENSE` preserved verbatim; unofficial Divine Dynasties release). Bundles Construction Credit parliamentary loans, Fiscal Ledger & Treasury Window updates, Construction Policy (6 Parliament priorities), the build-719 Army Counter toggle fix, and optional Parliament policy hooks consumed by `Civilian Employment`, `Civilian Response`, and `Civic Payroll`.
+
+[Install and compatibility](DiplomacyOverhaul/README.md) · [DiplomacyOverhaul-0.14.0-dd1.zip](downloads/DiplomacyOverhaul-0.14.0-dd1.zip)
+
+## Meta Rules v0.8.0-dd1 — Divine Dynasties Community Fork
+
+MIT community fork of [Gaok1's Meta Rules v0.8.0](https://github.com/Gaok1/worldbox-meta-rules) (original `LICENSE` preserved verbatim; unofficial Divine Dynasties release). Adds Stat Efficiency optimization, paged/searchable `Manage Members → At Death` and `Former (session)` rosters, and a lightweight non-competing standalone MIT fallback archive (`StandaloneHistoryFallback.cs`) that stays dormant when a compatible external archive is installed and activates automatically for standalone MIT installs.
+
+[Install and compatibility](MetaRules/README.md) · [MetaRules-0.8.0-dd1.zip](downloads/MetaRules-0.8.0-dd1.zip)
+
+## Divine Dynasties Performance Core v0.3.0 — Terrain Math & Autosave Freeze Fix
+
+Upgrade over v0.2.0 adding SHA-256-validated autosave metadata caching (`AutoSaveManager.getAutoSaves`, standalone — `1046 ms` → `53 ms` warm in isolated catalogue tests without changing saves or retention rules) alongside the existing 4 verified Living World 1.1.0 terrain math patches.
+
+[Install and compatibility](DivineDynastiesPerformanceCore/README.md) · [DivineDynastiesPerformanceCore-0.3.0.zip](downloads/DivineDynastiesPerformanceCore-0.3.0.zip)
+
 ## Maritime Society v2.4.1 — Captains, Crew Councils, Shipbuilding & Piracy
 
 Adds autonomous captains, crew complements, weighted council votes, resource-funded shipbuilding, maritime payroll through Civic Payroll and Diplomacy Overhaul Parliament, organic pirate mutinies, royal petitions, harbor hiring capacity, and boat inspector/map markers. Requires `OceanBox 1.0.0-dd719.40-c13r1`, `Diplomacy Overhaul 0.14.0`, `Civilian Employment 0.2.1`, and `Civic Payroll 0.2.1`.
