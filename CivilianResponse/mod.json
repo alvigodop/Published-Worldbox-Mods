@@ -1,0 +1,15 @@
+{
+  "name": "Divine Dynasties Civilian Response",
+  "author": "Divine Dynasties",
+  "version": "0.3.0",
+  "description": "Civilian response, career education, merit leadership, military logistics/morale, and wildlife pack/herd ecology.",
+  "GUID": "driftai.worldbox.civilian-response",
+  "targetGameBuild": 719,
+  "UsePublicizedAssembly": true,
+  "Dependencies": [],
+  "OptionalDependencies": [
+    "devin.civmind",
+    "lapis0x0_diplomacy_overhaul"
+  ],
+  "IncompatibleWith": []
+}

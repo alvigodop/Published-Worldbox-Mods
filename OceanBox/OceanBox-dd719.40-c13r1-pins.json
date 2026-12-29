@@ -1,0 +1,53 @@
+{
+  "baseline_source_sha256": "81091d77a18a915311ae5e82f7dd6228b2448dce09c4de1517b3a2486a0d3506",
+  "candidate_dll_sha256": "2b6e6f415c7083d81d0bfe4dbe2bc16d9b59723cc2dce9aae54c72cb04df0b0d",
+  "files": {
+    "Core/MarineBehavior.cs": {
+      "after": "fa27ae252b3d795ae9bddebf43e966178e021f940c9c690c3dd35c6f26b5a56d",
+      "before": "04af343d4719ef0f5c1618a59ac641b06b0f45f5fd6109964c623d5070747203",
+      "linebreak": "lf"
+    },
+    "Core/MarineSmallRoam.cs": {
+      "after": "a71a3b239da96a73fd779081a1d8f27024f37249d9a1b7372b542e155a911f4c",
+      "before": null,
+      "linebreak": "lf"
+    },
+    "Core/MarineSteeringLease.cs": {
+      "after": "a6c58109cc33037716a669b7bd9404c3a66e93b11066ec9efd71be6d66a8182b",
+      "before": "a142d027180206f490ba974ab5fcafedc329d76c4205241104b7089e9d5c1498",
+      "linebreak": "lf"
+    },
+    "Core/OceanManager.cs": {
+      "after": "0807779f6461119103c027025def4f49baddb49be0a1760c3c9d6ec8ad5145b0",
+      "before": "fdd8bf8392a7699a38a1e7883f2cce451b2c52256a1462d85b0d2e4d9605a8f3",
+      "linebreak": "lf"
+    },
+    "Entities/SeaCreatures/FishSchool.cs": {
+      "after": "a6570d2094a4a9e2820e4f918c9a402f6a1134cc49cf814ee9bc5c268b4c05b3",
+      "before": "823a69e250d34125215e11533d88c0bbcc675454c7649eac8d509fa7a61c3e6a",
+      "linebreak": "lf"
+    },
+    "Entities/SeaCreatures/Kraken.cs": {
+      "after": "9a0ef07bfe5dc38c71295cfbe29aa8ff02160eae7a28de52292e5df7a2dcd3ad",
+      "before": "96b6482fcedc58155b143475a71799c8f0dd427ccc80ede6048fed736dfa4ee5",
+      "linebreak": "lf"
+    },
+    "Entities/SeaCreatures/SeaCreatureBase.cs": {
+      "after": "569257b72b61e1156f0db6ad7238a1cfc7c3b1bdb47dc24c4baf0cdf4bc6ea9d",
+      "before": "064713dc1ba88d3e947122ea3406594fe80e6de14b974abe539d2c6fef09c9fd",
+      "linebreak": "lf"
+    },
+    "Entities/SeaCreatures/Shark.cs": {
+      "after": "86d5445635d0097180d78ecb1e63fca7999b15d32637f42621e533ea93f1bdde",
+      "before": "8ad9101cd97077a6b7c067ddde967c066258fcf4d3801c87848dbbadf6f8486d",
+      "linebreak": "lf"
+    },
+    "mod.json": {
+      "after": "4dcb632123137abed434537cdec385303159e762cfb40c7169947bf0c7f3f355",
+      "before": "6c52441208f0b36d25fade4434163c5bc57bdfb505143b8674cc1c056e52c306",
+      "linebreak": "lf"
+    }
+  },
+  "patch_sha256": "57efe92d74181dc72e10b1cbcaf5ecf9608765cf54c4eb8c5ca43b0594d0c491",
+  "release_source_sha256": "b77031e6b6ce141f8ca92067e6a2a1a6ed0d50b7aaca71559172c5f9d48047b8"
+}

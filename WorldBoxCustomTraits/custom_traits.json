@@ -1,0 +1,50 @@
+{
+  "schema": 1,
+  "traits": [
+    {
+      "id": "dd_royal_bearing",
+      "enabled": true,
+      "name": "Royal Bearing",
+      "description": "Commands natural respect in councils, succession, and diplomacy.",
+      "group_id": "spirit",
+      "icon_from_trait": "ambitious",
+      "birth_chance": 0.008,
+      "inherit_chance": 0.35,
+      "opposites": ["stupid"],
+      "stats": {
+        "diplomacy": 2,
+        "stewardship": 1
+      }
+    },
+    {
+      "id": "dd_iron_resolve",
+      "enabled": true,
+      "name": "Iron Resolve",
+      "description": "Endures hardship and battle without faltering.",
+      "group_id": "mind",
+      "icon_from_trait": "strong_minded",
+      "birth_chance": 0.008,
+      "inherit_chance": 0.35,
+      "opposites": ["weak"],
+      "stats": {
+        "armor": 2,
+        "warfare": 1
+      }
+    },
+    {
+      "id": "dd_example_custom",
+      "enabled": false,
+      "name": "Example Bloodline Mark",
+      "description": "Template trait showing all supported fields. Copy into custom_traits.user.json and set enabled to true.",
+      "group_id": "special",
+      "icon_from_trait": "eagle_eyed",
+      "birth_chance": 0.005,
+      "inherit_chance": 0.5,
+      "opposites": [],
+      "stats": {
+        "intelligence": 2,
+        "lifespan": 15
+      }
+    }
+  ]
+}

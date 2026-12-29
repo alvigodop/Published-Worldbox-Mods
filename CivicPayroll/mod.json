@@ -1,0 +1,15 @@
+{
+  "name": "Classical Economics: Civic Payroll",
+  "author": "Divine Dynasties",
+  "version": "0.2.1",
+  "description": "Parliament-controlled extraction payroll and optional bounded old-age child inheritance.",
+  "GUID": "driftai.worldbox.civic-payroll",
+  "targetGameBuild": 719,
+  "UsePublicizedAssembly": true,
+  "Dependencies": [],
+  "OptionalDependencies": [
+    "driftai.classicaleconomics.observer",
+    "lapis0x0_diplomacy_overhaul"
+  ],
+  "IncompatibleWith": []
+}

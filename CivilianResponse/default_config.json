@@ -1,0 +1,49 @@
+{
+  "Civilian": [
+    {
+      "Id": "ConcurrentFirePriority",
+      "Type": "SWITCH",
+      "BoolVal": true
+    },
+    {
+      "Id": "ThresholdReadingAccess",
+      "Type": "SWITCH",
+      "BoolVal": true
+    },
+    {
+      "Id": "PostwarRecoveryPreference",
+      "Type": "SWITCH",
+      "BoolVal": true
+    },
+    {
+      "Id": "CivicWorkExperience",
+      "Type": "SWITCH",
+      "BoolVal": true
+    },
+    {
+      "Id": "CareerEducation",
+      "Type": "SWITCH",
+      "BoolVal": true
+    },
+    {
+      "Id": "RoyalBloodlineMerit",
+      "Type": "SWITCH",
+      "BoolVal": true
+    },
+    {
+      "Id": "MilitaryCaptainMerit",
+      "Type": "SWITCH",
+      "BoolVal": true
+    },
+    {
+      "Id": "MilitarySociety",
+      "Type": "SWITCH",
+      "BoolVal": true
+    },
+    {
+      "Id": "WildlifeEcology",
+      "Type": "SWITCH",
+      "BoolVal": true
+    }
+  ]
+}

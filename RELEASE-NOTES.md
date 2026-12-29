@@ -1,5 +1,59 @@
 # WorldBox mod release notes
 
+## Maritime Society v2.4.1 — Captains, Crew Councils, Shipbuilding & Piracy
+
+Adds autonomous captains, crew complements, weighted council votes, resource-funded shipbuilding, maritime payroll through Civic Payroll and Diplomacy Overhaul Parliament, organic pirate mutinies, royal petitions, harbor hiring capacity, and boat inspector/map markers. Requires `OceanBox 1.0.0-dd719.40-c13r1`, `Diplomacy Overhaul 0.14.0`, `Civilian Employment 0.2.1`, and `Civic Payroll 0.2.1`.
+
+[Install and compatibility](MaritimeSociety/README.md) · [MaritimeSociety-2.4.1.zip](downloads/MaritimeSociety-2.4.1.zip)
+
+## OceanBox v1.0.0-dd719.40-c13r1 — Build-719 Compatibility Fork
+
+MIT compatibility fork of Aymaan's OceanBox for WorldBox build 719 with marine movement/steering fixes, sprite pixel readback stability, and safe world ownership binding. Required for `Maritime Society 2.4.1` and `OceanBox Transition Guard 0.1.7-c13r1`. Install upstream `Aymaan.WorldForge` separately.
+
+[Install and compatibility](OceanBox/README.md) · [OceanBox-1.0.0-dd719.40-c13r1.zip](downloads/OceanBox-1.0.0-dd719.40-c13r1.zip)
+
+## OceanBox Transition Guard v0.1.7-c13r1 — Safe Map-Transition & Pause Guard
+
+Clean runtime-only guard for `OceanBox 1.0.0-dd719.40-c13r1` adding map-transition deferral, modal pause gating, failed-route retry, and minimap markers without modifying `OceanBox.dll`.
+
+[Install and compatibility](OceanBoxTransitionGuard/README.md) · [OceanBoxTransitionGuard-0.1.7-c13r1.zip](downloads/OceanBoxTransitionGuard-0.1.7-c13r1.zip)
+
+## First Contact Diplomacy v0.3.0 — Discovery, Geopolitics & Peace Treaties
+
+Major update adding balance-of-power coalitions, war exhaustion (with optional Diplomacy Overhaul PeaceTalks integration), reputation, conquest unrest, and multi-clause peace treaties (exact conservation gold reparations, truces, truce-breaking penalties, and annual tributes).
+
+[Install and compatibility](FirstContactDiplomacy/README.md) · [FirstContactDiplomacy-0.3.0.zip](downloads/FirstContactDiplomacy-0.3.0.zip)
+
+## Divine Dynasties: Civilian Employment v0.2.1
+
+Standalone MIT release (zero hard third-party dependencies): aptitude-based hiring, useful idle employment, emergency food relief, colonist ordering, evacuation, and overseas migration coordination.
+
+[Install and compatibility](CivilianEmployment/README.md) · [WorldBoxCivilianEmployment-0.2.1.zip](downloads/WorldBoxCivilianEmployment-0.2.1.zip)
+
+## Divine Dynasties: Civilian Response v0.3.0
+
+Standalone MIT release (zero hard third-party dependencies): career education, merit-aware royal/captain leadership, peacetime drills, army morale/campaign supply & foraging (exact food conservation), herd migration, and predator pack flanking.
+
+[Install and compatibility](CivilianResponse/README.md) · [WorldBoxCivilianResponse-0.3.0.zip](downloads/WorldBoxCivilianResponse-0.3.0.zip)
+
+## Divine Dynasties: Civic Payroll & Banking v0.2.1
+
+Standalone MIT release (zero hard third-party dependencies): conserved career wages, demand-sensitive food and equipment markets, personal banking, old-age direct-child inheritance, municipal relief, and corruption safeguards.
+
+[Install and compatibility](CivicPayroll/README.md) · [WorldBoxCivicPayroll-0.2.1.zip](downloads/WorldBoxCivicPayroll-0.2.1.zip)
+
+## Divine Dynasties: Custom Traits v0.1.0
+
+JSON-authored custom actor traits (`custom_traits.json` / `custom_traits.user.json`) with native `AssetManager.traits` registration, configurable natural birth emergence, and 1-/2-parent `BabyMaker.makeBaby` inheritance.
+
+[Install and compatibility](WorldBoxCustomTraits/README.md) · [WorldBoxCustomTraits-0.1.0.zip](downloads/WorldBoxCustomTraits-0.1.0.zip)
+
+## Fortification Interoperability v0.1.0
+
+Clean 4-mod public-stack verified coordinator linking `Frontiers 2.0.1`, `Walls & Sieges 1.4.0`, and `Diplomacy Overhaul 0.14.0` through Parliament wall doctrines while preserving upstream structure ownership.
+
+[Install and compatibility](FortificationInterop/README.md) · [WorldBoxFortificationInterop-0.1.0.zip](downloads/WorldBoxFortificationInterop-0.1.0.zip)
+
 ## First Contact Diplomacy v0.1.5 — Kingdoms Must Meet
 
 Discover foreign kingdoms through encounters between citizens. Crossing a border or sailing past a coast doesn't establish contact. Ordinary foreign war and alliance actions respect mutual discovery, and knowledge persists in your save. Earlier controlled tests verified contact and save/reload; the standalone package compiled and loaded, but the diplomacy transition was not independently reproduced in that run. Organic overseas discovery is unverified.

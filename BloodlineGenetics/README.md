@@ -1,4 +1,4 @@
-# Bloodline Genetics (Genetics Plus 0.2.0 fork) — private review candidate
+# Bloodline Genetics (Genetics Plus 0.2.0 fork) — Public Release
 
 Choose trait inheritance chances for individual units. The fork adds founder bloodlines, inherited membership, conditional Birth Rules and newborn trait or group declarations. Bloodline membership tracks ancestry separately from any declared clan, culture, religion, language or subspecies.
 

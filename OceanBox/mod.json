@@ -1,0 +1,16 @@
+{
+  "name": "OceanBox",
+  "author": "Aymaan",
+  "version": "1.0.0-dd719.40-c13r1",
+  "description": "Transform empty oceans into living ecosystems. Features naval warfare, sea creatures (sharks, whales, kraken), maritime trade routes, pirate raids, fishing economy, NPZD ocean ecosystem simulation with real-time overlays, and 15+ god powers including tsunamis and whirlpools.",
+  "iconPath": "icon.png",
+  "GUID": "Aymaan.OceanBox",
+  "targetGameBuild": 719,
+  "ModType": 1,
+  "UsePublicizedAssembly": true,
+  "Dependencies": [
+    "Aymaan.WorldForge"
+  ],
+  "OptionalDependencies": [],
+  "IncompatibleWith": []
+}

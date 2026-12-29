@@ -1,0 +1,15 @@
+{
+  "name": "Divine Dynasties Civilian Employment",
+  "author": "Divine Dynasties",
+  "version": "0.2.1",
+  "description": "Civilian staffing and aptitude, same-kingdom food shipments and native colonist ordering; optional local resident migration.",
+  "GUID": "driftai.worldbox.civilian-employment",
+  "targetGameBuild": 719,
+  "UsePublicizedAssembly": true,
+  "Dependencies": [],
+  "OptionalDependencies": [
+    "devin.civmind",
+    "lapis0x0_diplomacy_overhaul"
+  ],
+  "IncompatibleWith": []
+}

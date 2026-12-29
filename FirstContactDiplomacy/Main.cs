@@ -50,6 +50,21 @@ namespace DivineDynasties.FirstContact
                 harmony.UnpatchSelf();
                 throw;
             }
+            // An observation hook may never change gameplay readiness checks.
+            var chronicleHarmony = new Harmony(Owner + ".voyage-chronicle");
+            try { VoyageChronicle.Install(chronicleHarmony); }
+            catch (Exception error)
+            {
+                chronicleHarmony.UnpatchSelf();
+                LogInfo("Optional voyage chronicle unavailable: " + error.GetType().Name);
+            }
+            var geopoliticsHarmony = new Harmony(Owner + ".strategic-diplomacy");
+            try { StrategicDiplomacyHooks.Install(geopoliticsHarmony); }
+            catch (Exception error)
+            {
+                geopoliticsHarmony.UnpatchSelf();
+                LogInfo("Optional strategic diplomacy unavailable: " + error.GetType().Name);
+            }
         }
 
         static HarmonyMethod Hook(string name) => new HarmonyMethod(typeof(Main), name);
@@ -86,6 +101,8 @@ namespace DivineDynasties.FirstContact
         static void ObserveArrival(Actor __instance, WorldTile __0, WorldTile __state, bool __runOriginal)
         {
             var arrived = __instance.current_tile;
+            if (__runOriginal && arrived == __0 && arrived != __state)
+                VoyageChronicle.ShipMoved(__instance, arrived);
             if (!__runOriginal || arrived != __0 || __state == null || arrived == __state ||
                 !Dry(arrived) || !StrictContactPolicy.Adjacent(__state.x, __state.y, arrived.x, arrived.y))
                 return;
@@ -99,6 +116,7 @@ namespace DivineDynasties.FirstContact
         {
             if (__state && __runOriginal && __instance.current_tile == __1 && Dry(__1))
             {
+                VoyageChronicle.Landed(__instance, __0, __1);
                 RecordArrival(__instance, __1);
             }
         }
@@ -114,6 +132,7 @@ namespace DivineDynasties.FirstContact
                 return;
             var visitor = actor.kingdom;
             // Check the same tile and at most two connected dry cardinal steps.
+            // Do not use admitted fixture landmasses or scan the whole population.
             void Check(WorldTile tile)
             {
                 if (!tile.hasUnits()) return;
@@ -124,6 +143,7 @@ namespace DivineDynasties.FirstContact
                     if (StrictContactPolicy.Known(ReadContact(visitor,host),ReadContact(host,visitor))) return;
                     visitor.data.set(ContactKey(host),true);
                     host.data.set(ContactKey(visitor),true);
+                    VoyageChronicle.Contact(actor,arrived,host);
                 }));
             }
             Check(arrived);

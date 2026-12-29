@@ -1,8 +1,8 @@
 {
   "name": "First Contact Diplomacy",
   "author": "Divine Dynasties",
-  "version": "0.1.5",
-  "description": "Kingdoms learn about foreign civilizations from physical encounters between living units.",
+  "version": "0.3.0",
+  "description": "Kingdoms learn about foreign civilizations from physical encounters, with balance-of-power, war exhaustion, and multi-clause peace treaties.",
   "GUID": "driftai.worldbox.first-contact",
   "targetGameBuild": 719,
   "UsePublicizedAssembly": false,

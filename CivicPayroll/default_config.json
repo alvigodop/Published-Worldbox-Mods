@@ -1,0 +1,44 @@
+{
+  "Civic Payroll": [
+    {
+      "Id": "ParliamentaryExtractionWage",
+      "Type": "SWITCH",
+      "BoolVal": true
+    },
+    {
+      "Id": "DirectChildCashInheritance",
+      "Type": "SWITCH",
+      "BoolVal": true
+    },
+    {
+      "Id": "EnableCivicBanking",
+      "Type": "SWITCH",
+      "BoolVal": true
+    },
+    {
+      "Id": "ConstructionCompletionWages",
+      "Type": "SWITCH",
+      "BoolVal": false
+    },
+    {
+      "Id": "RoyalTreasuryFirstMusterPay",
+      "Type": "SWITCH",
+      "BoolVal": false
+    },
+    {
+      "Id": "CivicMarketAndLivingStandards",
+      "Type": "SWITCH",
+      "BoolVal": true
+    },
+    {
+      "Id": "CareerSeniorityWages",
+      "Type": "SWITCH",
+      "BoolVal": true
+    },
+    {
+      "Id": "ExtendedFamilyInheritance",
+      "Type": "SWITCH",
+      "BoolVal": true
+    }
+  ]
+}

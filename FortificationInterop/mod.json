@@ -1,0 +1,16 @@
+{
+  "name": "Fortification Interoperability",
+  "author": "Divine Dynasties",
+  "version": "0.1.0",
+  "description": "Coordinates Parliament wall doctrines without altering the upstream mods.",
+  "GUID": "driftai.worldbox.fortification-interop",
+  "targetGameBuild": 719,
+  "UsePublicizedAssembly": true,
+  "Dependencies": [
+    "MIDNIGHT_FRONTIERS",
+    "ROUGH_SHERIFF42_WALLS___SIEGES",
+    "LAPIS0X0_DIPLOMACY_OVERHAUL"
+  ],
+  "OptionalDependencies": [],
+  "IncompatibleWith": []
+}

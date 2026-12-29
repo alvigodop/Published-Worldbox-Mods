@@ -1,0 +1,12 @@
+{
+  "name": "Divine Dynasties: Custom Traits",
+  "author": "Divine Dynasties",
+  "version": "0.1.0",
+  "description": "User-authored custom traits defined in JSON with natural birth emergence, genetic inheritance, stat modifiers, and native Trait Editor / Genetics Plus / Meta Rules compatibility.",
+  "GUID": "driftai.worldbox.custom-traits",
+  "targetGameBuild": 719,
+  "UsePublicizedAssembly": false,
+  "Dependencies": [],
+  "OptionalDependencies": [],
+  "IncompatibleWith": []
+}

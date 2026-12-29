@@ -1,0 +1,14 @@
+{
+  "name": "OceanBox Transition Guard",
+  "author": "Divine Dynasties",
+  "version": "0.1.7-c13r1",
+  "description": "Defer the pinned OceanBox scheduler while the native map is loading.",
+  "GUID": "driftai.worldbox.oceanbox-transition",
+  "targetGameBuild": 719,
+  "UsePublicizedAssembly": false,
+  "Dependencies": [
+    "Aymaan.OceanBox"
+  ],
+  "OptionalDependencies": [],
+  "IncompatibleWith": []
+}

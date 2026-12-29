@@ -1,0 +1,49 @@
+{
+  "Civilian": [
+    {
+      "Id": "TimberShortageStaffing",
+      "Type": "SWITCH",
+      "BoolVal": true
+    },
+    {
+      "Type": "SWITCH",
+      "BoolVal": true,
+      "Id": "FoodReliefPriority"
+    },
+    {
+      "Id": "NativeVacancyStaffing",
+      "Type": "SWITCH",
+      "BoolVal": true
+    },
+    {
+      "Type": "SWITCH",
+      "BoolVal": true,
+      "Id": "NativeMinerAptitude"
+    },
+    {
+      "Type": "SWITCH",
+      "BoolVal": true,
+      "Id": "NativeColonistOrdering"
+    },
+    {
+      "BoolVal": true,
+      "Id": "AutomaticResidentMigration",
+      "Type": "SWITCH"
+    },
+    {
+      "BoolVal": true,
+      "Id": "BroadAptitudeHiring",
+      "Type": "SWITCH"
+    },
+    {
+      "BoolVal": true,
+      "Id": "CivilianEvacuation",
+      "Type": "SWITCH"
+    },
+    {
+      "BoolVal": true,
+      "Id": "OverseasCivilianMigration",
+      "Type": "SWITCH"
+    }
+  ]
+}
