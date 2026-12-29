@@ -4,7 +4,7 @@
 **License:** MIT (Divine Dynasties / DriftAI)  
 **Dependencies:**
 - [OceanBox 1.0.0-dd719.40-c13r1](../OceanBox/README.md) (`Aymaan.OceanBox`, exact build included in this repository)
-- [Diplomacy Overhaul v0.14.0](https://github.com/Lapis0x0/worldbox-diplomacy-overhaul/releases/tag/v0.14.0) (`lapis0x0_diplomacy_overhaul`)
+- [Diplomacy Overhaul 0.14.0-dd1](../DiplomacyOverhaul/README.md) (`lapis0x0_diplomacy_overhaul`; recommended bundled community fork of [upstream v0.14.0](https://github.com/Lapis0x0/worldbox-diplomacy-overhaul/releases/tag/v0.14.0); install only one version)
 - [Civilian Employment v0.2.1](../CivilianEmployment/README.md) (`driftai.worldbox.civilian-employment`)
 - [Civic Payroll & Banking v0.2.1](../CivicPayroll/README.md) (`driftai.worldbox.civic-payroll`)
 
